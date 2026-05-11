@@ -1,0 +1,22 @@
+boot_animation.py
+
+$env:BOOT_ASPECT="16_9"
+python -m manim -qh boot_animation.py SystemBoot
+
+$env:BOOT_ASPECT="16_10"
+python -m manim -qh boot_animation.py SystemBoot
+
+$env:BOOT_ASPECT="21_9"
+python -m manim -qh boot_animation.py SystemBoot
+
+
+loop_menu_animation.py
+
+$env:BOOT_ASPECT="16_9"
+python -m manim -qh loop_menu_animation.py MainMenuBackground
+
+$env:BOOT_ASPECT="16_10"
+python -m manim -qh loop_menu_animation.py MainMenuBackground
+
+$env:BOOT_ASPECT="21_9"
+python -m manim -qh loop_menu_animation.py MainMenuBackground
